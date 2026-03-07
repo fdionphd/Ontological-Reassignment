@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-04
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398699
 **Subject:** Consciousness Studies
@@ -190,4 +190,4 @@ This work presents Ontological Reassignment as a rigorous framework for the stru
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Ontological Reassignment*. TUOS Press. https://doi.org/10.5281/zenodo.18398699
+Dion Fryson, Ph.D. (2024). *Ontological Reassignment*. TUOS Press. https://doi.org/10.5281/zenodo.18398699
